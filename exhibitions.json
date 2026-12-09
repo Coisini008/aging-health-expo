@@ -1,0 +1,513 @@
+{
+  "last_updated": "2026-12-09T17:50:00+08:00",
+  "update_mode": "automated",
+  "sources_count": 21,
+  "exhibitions": [
+    {
+      "id": "atlife-2027",
+      "scope": "domestic",
+      "venue_group": "tainex",
+      "categories": ["assistive_tech", "long_term_care", "smart_healthcare"],
+      "start_date": "2027-05-13",
+      "end_date": "2027-05-16",
+      "url": "https://www.chanchao.com.tw/ATLife/",
+      "zh": {
+        "name": "ATLife 臺灣輔具暨長期照護大展",
+        "venue": "台北南港展覽館一館 1F",
+        "city": "台北市",
+        "organizer": "國立陽明交通大學 ICF 暨輔具科技研究中心 / 展昭國際",
+        "description": "全台規模最大、具全球指標性的輔具與長照專門展，聚焦智慧科技輔具、AI 復能應用、居家無障礙及長照服務產業鏈。"
+      },
+      "en": {
+        "name": "ATLife - Taiwan Assistive Technology & Long-Term Care Exhibition",
+        "venue": "Taipei Nangang Exhibition Center, Hall 1 (1F)",
+        "city": "Taipei, Taiwan",
+        "organizer": "NYCU Assistive Technology Center / Chan Chao Int'l",
+        "description": "Taiwan's largest and globally recognized exhibition for assistive technology, smart care aids, home accessibility, and long-term care services."
+      }
+    },
+    {
+      "id": "cares-expo-taipei-2027",
+      "scope": "domestic",
+      "venue_group": "tainex",
+      "categories": ["long_term_care", "smart_healthcare", "assistive_tech"],
+      "start_date": "2027-09-30",
+      "end_date": "2027-10-02",
+      "url": "https://caresexpo.com/",
+      "zh": {
+        "name": "台北國際照顧博覽會 (Cares Expo Taipei)",
+        "venue": "台北南港展覽館一館 4F",
+        "city": "台北市",
+        "organizer": "侒可傳媒 (AnkeCare)",
+        "description": "強調跨域整合「生活、醫療、長期照顧」三大板塊的亞太 B2B 專業展會，涵蓋照顧科技、銀髮住宅與長照產業鏈。"
+      },
+      "en": {
+        "name": "Cares Expo Taipei",
+        "venue": "Taipei Nangang Exhibition Center, Hall 1 (4F)",
+        "city": "Taipei, Taiwan",
+        "organizer": "AnkeCare",
+        "description": "Asia-Pacific B2B care industry expo integrating living, healthcare, and long-term care ecosystems, care tech, and senior housing."
+      }
+    },
+    {
+      "id": "healthcare-expo-taiwan-2026",
+      "scope": "domestic",
+      "venue_group": "tainex",
+      "categories": ["smart_healthcare", "telemedicine", "long_term_care"],
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-06",
+      "url": "https://expo.taiwan-healthcare.org/",
+      "zh": {
+        "name": "台灣醫療科技展 (第10屆)",
+        "venue": "台北南港展覽館一館",
+        "city": "台北市",
+        "organizer": "生策會 / 生策中心",
+        "description": "橫跨醫療、電子資通訊與生醫科技的大型展會，展示 AI 智慧醫院、遠距醫療、在宅醫療與高齡復能創新成果。"
+      },
+      "en": {
+        "name": "Healthcare+ Expo Taiwan (10th Edition)",
+        "venue": "Taipei Nangang Exhibition Center, Hall 1",
+        "city": "Taipei, Taiwan",
+        "organizer": "IBMI / RBMP",
+        "description": "Premier medical and ICT cross-industry expo showcasing AI smart hospitals, telemedicine, hospital-at-home, and aging rehabilitation innovations."
+      }
+    },
+    {
+      "id": "healthcare-expo-taiwan-2027",
+      "scope": "domestic",
+      "venue_group": "tainex",
+      "categories": ["smart_healthcare", "telemedicine", "long_term_care"],
+      "start_date": "2027-12-02",
+      "end_date": "2027-12-05",
+      "url": "https://expo.taiwan-healthcare.org/",
+      "zh": {
+        "name": "台灣醫療科技展 (2027 預計檔期)",
+        "venue": "台北南港展覽館一館",
+        "city": "台北市",
+        "organizer": "生策會 / 生策中心",
+        "description": "每年 12 月上旬於南港展覽館舉行，聚焦臨床智慧醫療、遠距健康管理、精準醫療與高齡照護科技。"
+      },
+      "en": {
+        "name": "Healthcare+ Expo Taiwan (2027 Expected)",
+        "venue": "Taipei Nangang Exhibition Center, Hall 1",
+        "city": "Taipei, Taiwan",
+        "organizer": "IBMI / RBMP",
+        "description": "Annual December flagship medical technology expo focusing on smart clinical care, remote health management, and aging care solutions."
+      }
+    },
+    {
+      "id": "hats-2026",
+      "scope": "domestic",
+      "venue_group": "twtc",
+      "categories": ["long_term_care", "smart_healthcare"],
+      "start_date": "2026-08-07",
+      "end_date": "2026-08-09",
+      "url": "https://www.hats.org.tw/",
+      "zh": {
+        "name": "高齡健康產業博覽會 (第3屆)",
+        "venue": "台北世貿中心一館",
+        "city": "台北市",
+        "organizer": "生策會 / 生策中心",
+        "description": "呼應超高齡社會需求，聚焦高齡健康照護、在宅安老、智慧樂齡生活、運動活力與高齡友善科技。"
+      },
+      "en": {
+        "name": "Healthy Aging Tech Show (HATS)",
+        "venue": "Taipei World Trade Center, Hall 1",
+        "city": "Taipei, Taiwan",
+        "organizer": "IBMI / RBMP",
+        "description": "Dedicated to super-aged society needs, spotlighting senior health care, aging-in-place, smart silver living, and active longevity."
+      }
+    },
+    {
+      "id": "hats-2027",
+      "scope": "domestic",
+      "venue_group": "twtc",
+      "categories": ["long_term_care", "smart_healthcare"],
+      "start_date": "2027-08-06",
+      "end_date": "2027-08-08",
+      "url": "https://www.hats.org.tw/",
+      "zh": {
+        "name": "高齡健康產業博覽會 (2027 預計檔期)",
+        "venue": "台北世貿中心一館",
+        "city": "台北市",
+        "organizer": "生策會 / 生策中心",
+        "description": "預計於 2027 年夏季在台北世貿一館登場，涵蓋智慧照護、預防醫學、銀髮食衣住行育樂與樂齡科技。"
+      },
+      "en": {
+        "name": "Healthy Aging Tech Show (HATS 2027 Expected)",
+        "venue": "Taipei World Trade Center, Hall 1",
+        "city": "Taipei, Taiwan",
+        "organizer": "IBMI / RBMP",
+        "description": "Expected in summer 2027 at TWTC Hall 1, covering smart senior care, preventive health, and age-friendly living technologies."
+      }
+    },
+    {
+      "id": "medical-taiwan-2027",
+      "scope": "domestic",
+      "venue_group": "twtc",
+      "categories": ["telemedicine", "smart_healthcare", "assistive_tech"],
+      "start_date": "2027-07-08",
+      "end_date": "2027-07-10",
+      "url": "https://www.medicaltaiwan.com.tw/",
+      "zh": {
+        "name": "Medical Taiwan 台灣國際醫療暨健康照護展",
+        "venue": "台北世貿一館 / 南港展覽館（依官網公告）",
+        "city": "台北市",
+        "organizer": "中華民國對外貿易發展協會 (TAITRA)",
+        "description": "外貿協會主辦之專業外銷導向國際醫療展，主力涵蓋遠距醫療、智慧醫療器材、高齡照護與復健輔具供應鏈。"
+      },
+      "en": {
+        "name": "Medical Taiwan - Int'l Medical, Health & Care Exhibition",
+        "venue": "Taipei World Trade Center / TaiNEX",
+        "city": "Taipei, Taiwan",
+        "organizer": "TAITRA",
+        "description": "Export-oriented international healthcare trade show organized by TAITRA, featuring telemedicine, smart medical devices, and eldercare solutions."
+      }
+    },
+    {
+      "id": "ageless-expo-kaohsiung-2027",
+      "scope": "domestic",
+      "venue_group": "other_tw",
+      "categories": ["long_term_care", "assistive_tech", "smart_healthcare"],
+      "start_date": "2027-11-05",
+      "end_date": "2027-11-07",
+      "url": "https://www.kecc.com.tw/",
+      "zh": {
+        "name": "樂。無齡博覽會 (AGELESS EXPO)",
+        "venue": "高雄展覽館 北館",
+        "city": "高雄市",
+        "organizer": "高雄展覽館 / 相關高齡產業單位",
+        "description": "南台灣指標性高齡與長照產業平台，聚焦高齡友善環境、在宅安老、智慧健康促進與行動輔具。"
+      },
+      "en": {
+        "name": "AGELESS EXPO Kaohsiung",
+        "venue": "Kaohsiung Exhibition Center (North Hall)",
+        "city": "Kaohsiung, Taiwan",
+        "organizer": "KECC",
+        "description": "Southern Taiwan's flagship senior living and health expo focusing on age-friendly environments, aging-in-place, and mobility aids."
+      }
+    },
+    {
+      "id": "caretex-tokyo-winter-2026",
+      "scope": "international",
+      "venue_group": "asia",
+      "categories": ["long_term_care", "assistive_tech", "smart_healthcare"],
+      "start_date": "2026-12-16",
+      "end_date": "2026-12-18",
+      "url": "https://caretex.jp/",
+      "zh": {
+        "name": "CareTEX Tokyo [Winter] 日本東京高齡照護產業展",
+        "venue": "東京國際展示場 (Tokyo Big Sight)",
+        "city": "日本東京",
+        "organizer": "Boutiques, Inc.",
+        "description": "日本領先的高齡照護與福祉設施專業展，展出復健設備、智慧照護監測系統與銀髮生活支援科技。"
+      },
+      "en": {
+        "name": "CareTEX Tokyo [Winter]",
+        "venue": "Tokyo Big Sight",
+        "city": "Tokyo, Japan",
+        "organizer": "Boutiques, Inc.",
+        "description": "Japan's leading B2B trade show for nursing care, elderly care facilities, rehabilitation equipment, and smart care technologies."
+      }
+    },
+    {
+      "id": "caretex-nagoya-2027",
+      "scope": "international",
+      "venue_group": "asia",
+      "categories": ["long_term_care", "assistive_tech", "smart_healthcare"],
+      "start_date": "2027-02-03",
+      "end_date": "2027-02-04",
+      "url": "https://nagoya.caretex.jp/",
+      "zh": {
+        "name": "CareTEX Nagoya 日本名古屋高齡照護展",
+        "venue": "名古屋國際展示場 (Port Messe Nagoya)",
+        "city": "日本名古屋",
+        "organizer": "Boutiques, Inc.",
+        "description": "中部日本地區規模最大的介護用品、高齡設施與智慧照護科技 B2B 展會。"
+      },
+      "en": {
+        "name": "CareTEX Nagoya",
+        "venue": "Port Messe Nagoya",
+        "city": "Nagoya, Japan",
+        "organizer": "Boutiques, Inc.",
+        "description": "Central Japan's major B2B exhibition for elderly care products, nursing facility solutions, and care robotics."
+      }
+    },
+    {
+      "id": "kimes-2027",
+      "scope": "international",
+      "venue_group": "asia",
+      "categories": ["smart_healthcare", "assistive_tech", "telemedicine"],
+      "start_date": "2027-03-18",
+      "end_date": "2027-03-21",
+      "url": "https://kimes.kr/",
+      "zh": {
+        "name": "KIMES 2027 韓國國際醫療設備展 (第42屆)",
+        "venue": "首爾 COEX 展覽中心",
+        "city": "韓國首爾",
+        "organizer": "Korea E & Ex Inc.",
+        "description": "韓國規模最大的國際醫療器材、AI 智慧醫療、遠距醫療與復健輔具專業展覽。"
+      },
+      "en": {
+        "name": "KIMES 2027 (42nd Korea Int'l Medical & Hospital Equipment Show)",
+        "venue": "COEX Exhibition Center",
+        "city": "Seoul, South Korea",
+        "organizer": "Korea E & Ex Inc.",
+        "description": "South Korea's largest international exhibition for medical devices, AI smart healthcare, telemedicine, and rehabilitation equipment."
+      }
+    },
+    {
+      "id": "cmef-spring-2027",
+      "scope": "international",
+      "venue_group": "asia",
+      "categories": ["smart_healthcare", "assistive_tech", "telemedicine"],
+      "start_date": "2027-04-07",
+      "end_date": "2027-04-10",
+      "url": "https://www.cmef.com.cn/",
+      "zh": {
+        "name": "CMEF 2027 中國國際醫療器械博覽會 (春季展)",
+        "venue": "國家會展中心 (上海 NECC)",
+        "city": "中國上海",
+        "organizer": "Reed Sinopharm Exhibitions",
+        "description": "亞洲規模最大的醫療器械全產業鏈展會，涵蓋智慧健康、遠距醫療系統與復健養老設備。"
+      },
+      "en": {
+        "name": "CMEF Spring 2027 (95th China Int'l Medical Equipment Fair)",
+        "venue": "National Exhibition and Convention Center (NECC)",
+        "city": "Shanghai, China",
+        "organizer": "Reed Sinopharm Exhibitions",
+        "description": "Asia's largest medical equipment fair spanning smart health, remote monitoring, hospital infrastructure, and rehabilitation devices."
+      }
+    },
+    {
+      "id": "world-healthy-longevity-2027",
+      "scope": "international",
+      "venue_group": "asia",
+      "categories": ["long_term_care", "smart_healthcare"],
+      "start_date": "2027-04-26",
+      "end_date": "2027-04-30",
+      "url": "https://www.worldhealthylongevityfestival.com/",
+      "zh": {
+        "name": "第18屆世界健康長壽節 / Ageing Asia 2027",
+        "venue": "濱海灣金沙會展中心 (Marina Bay Sands)",
+        "city": "新加坡",
+        "organizer": "Ageing Asia",
+        "description": "亞太地區最具影響力的銀髮經濟、高齡照護創新與智慧樂齡生活 B2B 國際平台。"
+      },
+      "en": {
+        "name": "18th World Healthy Longevity Festival (Ageing Asia 2027)",
+        "venue": "Marina Bay Sands Expo & Convention Centre",
+        "city": "Singapore",
+        "organizer": "Ageing Asia",
+        "description": "Asia-Pacific's premier B2B platform for the silver economy, eldercare innovation, smart living technology, and longevity policy."
+      }
+    },
+    {
+      "id": "rehacare-asia-thailand-2027",
+      "scope": "international",
+      "venue_group": "asia",
+      "categories": ["assistive_tech", "long_term_care", "smart_healthcare"],
+      "start_date": "2027-09-08",
+      "end_date": "2027-09-10",
+      "url": "https://www.rehacare.com/",
+      "zh": {
+        "name": "REHACARE Asia 2027 (同期舉辦 Medical Fair Thailand)",
+        "venue": "曼谷國際貿易展覽中心 (BITEC)",
+        "city": "泰國曼谷",
+        "organizer": "Messe Düsseldorf Asia",
+        "description": "東南亞指標性復健、輔具與醫療健康展會，聚焦無障礙科技、照護設備與智慧醫療。"
+      },
+      "en": {
+        "name": "REHACARE Asia 2027 (co-located with Medical Fair Thailand)",
+        "venue": "BITEC Bangkok",
+        "city": "Bangkok, Thailand",
+        "organizer": "Messe Düsseldorf Asia",
+        "description": "Southeast Asia's key trade event for rehabilitation, assistive technology, long-term care, and medical innovations."
+      }
+    },
+    {
+      "id": "hcr-tokyo-2027",
+      "scope": "international",
+      "venue_group": "asia",
+      "categories": ["assistive_tech", "long_term_care"],
+      "start_date": "2027-10-13",
+      "end_date": "2027-10-15",
+      "url": "https://www.hcr.or.jp/",
+      "zh": {
+        "name": "H.C.R. 2027 第54屆日本國際福祉機器展",
+        "venue": "東京國際展示場 (Tokyo Big Sight)",
+        "city": "日本東京",
+        "organizer": "全國社會福祉協議會 / 保健福祉廣報協會",
+        "description": "亞洲規模最大的居家照護、福祉輔具與復健設備年度盛會，完整呈現日本高齡照護實務科技。"
+      },
+      "en": {
+        "name": "H.C.R. 2027 (54th Int'l Home Care & Rehabilitation Exhibition)",
+        "venue": "Tokyo Big Sight",
+        "city": "Tokyo, Japan",
+        "organizer": "Japan National Council of Social Welfare",
+        "description": "Asia's largest annual exhibition dedicated to welfare equipment, home care solutions, and rehabilitation devices."
+      }
+    },
+    {
+      "id": "naidex-national-2027",
+      "scope": "international",
+      "venue_group": "europe",
+      "categories": ["assistive_tech", "long_term_care"],
+      "start_date": "2027-03-23",
+      "end_date": "2027-03-24",
+      "url": "https://www.naidex.co.uk/",
+      "zh": {
+        "name": "Naidex National 2027 英國國際無障礙與輔具展",
+        "venue": "伯明罕國家展覽中心 (NEC Birmingham)",
+        "city": "英國伯明罕",
+        "organizer": "Roar B2B",
+        "description": "英國歷史最悠久、規模最大的身心障礙輔具、無障礙生活、神經復健與獨立生活展。"
+      },
+      "en": {
+        "name": "Naidex National 2027",
+        "venue": "NEC Birmingham",
+        "city": "Birmingham, United Kingdom",
+        "organizer": "Roar B2B",
+        "description": "The UK's premier event for disability resources, accessibility, independent living, and neuro-rehabilitation technologies."
+      }
+    },
+    {
+      "id": "hlth-europe-2027",
+      "scope": "international",
+      "venue_group": "europe",
+      "categories": ["smart_healthcare", "telemedicine"],
+      "start_date": "2027-06-21",
+      "end_date": "2027-06-24",
+      "url": "https://europe.hlth.com/",
+      "zh": {
+        "name": "HLTH Europe 2027 歐洲健康醫療創新展",
+        "venue": "阿姆斯特丹 RAI 會展中心",
+        "city": "荷蘭阿姆斯特丹",
+        "organizer": "HLTH Inc.",
+        "description": "歐洲指標性數位健康與醫療創新大會，聚焦 AI 醫療、遠距健康照護與跨國醫療系統轉型。"
+      },
+      "en": {
+        "name": "HLTH Europe 2027",
+        "venue": "RAI Amsterdam",
+        "city": "Amsterdam, Netherlands",
+        "organizer": "HLTH Inc.",
+        "description": "Europe's premier healthcare innovation event bringing together leaders in digital health, AI diagnostics, and virtual care."
+      }
+    },
+    {
+      "id": "rehacare-germany-2027",
+      "scope": "international",
+      "venue_group": "europe",
+      "categories": ["assistive_tech", "long_term_care"],
+      "start_date": "2027-09-15",
+      "end_date": "2027-09-18",
+      "url": "https://www.rehacare.com/",
+      "zh": {
+        "name": "REHACARE International 2027 德國杜塞道夫國際復健暨照護展",
+        "venue": "杜塞道夫展覽中心 (Messe Düsseldorf)",
+        "city": "德國杜塞道夫",
+        "organizer": "Messe Düsseldorf",
+        "description": "全球最具代表性的復健、輔具、預防醫學與自理生活國際專業大展。"
+      },
+      "en": {
+        "name": "REHACARE International 2027",
+        "venue": "Messe Düsseldorf",
+        "city": "Düsseldorf, Germany",
+        "organizer": "Messe Düsseldorf",
+        "description": "The world's leading trade fair for rehabilitation, assistive technology, prevention, inclusion, and independent care."
+      }
+    },
+    {
+      "id": "vive-2027",
+      "scope": "international",
+      "venue_group": "americas_me",
+      "categories": ["smart_healthcare", "telemedicine"],
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-17",
+      "url": "https://www.viveevent.com/",
+      "zh": {
+        "name": "ViVE 2027 數位健康與醫療資訊領袖展",
+        "venue": "Music City Center",
+        "city": "美國納許維爾 (Nashville, TN)",
+        "organizer": "HLTH & CHIME",
+        "description": "聚焦數位醫療轉型、醫療系統資訊互通性（Interoperability）與遠距健康服務的美國核心展會。"
+      },
+      "en": {
+        "name": "ViVE 2027",
+        "venue": "Music City Center",
+        "city": "Nashville, TN, USA",
+        "organizer": "HLTH & CHIME",
+        "description": "Premier digital health business event uniting healthcare executives, CIOs, and technology builders driving virtual care transformation."
+      }
+    },
+    {
+      "id": "himss-2027",
+      "scope": "international",
+      "venue_group": "americas_me",
+      "categories": ["smart_healthcare", "telemedicine"],
+      "start_date": "2027-04-05",
+      "end_date": "2027-04-08",
+      "url": "https://www.himssconference.com/",
+      "zh": {
+        "name": "HIMSS 2027 全球健康資訊科技大會暨展覽",
+        "venue": "McCormick Place",
+        "city": "美國芝加哥 (Chicago, IL)",
+        "organizer": "HIMSS",
+        "description": "全球最具規模的健康資訊科技（Health IT）、AI 臨床應用、遠距醫療與智慧醫院指標大展。"
+      },
+      "en": {
+        "name": "HIMSS 2027 Global Health Conference & Exhibition",
+        "venue": "McCormick Place",
+        "city": "Chicago, IL, USA",
+        "organizer": "HIMSS",
+        "description": "The world's premier health information and technology conference covering AI in medicine, interoperability, and smart hospital systems."
+      }
+    },
+    {
+      "id": "ata-nexus-2027",
+      "scope": "international",
+      "venue_group": "americas_me",
+      "categories": ["telemedicine", "smart_healthcare"],
+      "start_date": "2027-06-14",
+      "end_date": "2027-06-16",
+      "url": "https://www.ata-nexus.org/",
+      "zh": {
+        "name": "ATA Nexus 2027 美國遠距醫療協會年會",
+        "venue": "Orlando Convention Venue",
+        "city": "美國奧蘭多 (Orlando, FL)",
+        "organizer": "American Telemedicine Association (ATA)",
+        "description": "全球遠距醫療（Telehealth）與虛擬混合照護（Hybrid Care）領域最權威的年度專業盛會。"
+      },
+      "en": {
+        "name": "ATA Nexus 2027",
+        "venue": "Orlando, Florida",
+        "city": "Orlando, FL, USA",
+        "organizer": "American Telemedicine Association (ATA)",
+        "description": "The premier global meeting dedicated exclusively to virtual care, telehealth, remote patient monitoring, and hybrid care models."
+      }
+    },
+    {
+      "id": "hlth-usa-2027",
+      "scope": "international",
+      "venue_group": "americas_me",
+      "categories": ["smart_healthcare", "telemedicine", "long_term_care"],
+      "start_date": "2027-10-17",
+      "end_date": "2027-10-20",
+      "url": "https://www.hlth.com/",
+      "zh": {
+        "name": "HLTH USA 2027 美國醫療創新大展",
+        "venue": "Las Vegas Convention Venue",
+        "city": "美國拉斯維加斯 (Las Vegas, NV)",
+        "organizer": "HLTH Inc.",
+        "description": "全球最大規模的健康醫療創新生態系盛會，涵蓋 AI 醫療、數位療法、居家照護與智慧健康平台。"
+      },
+      "en": {
+        "name": "HLTH USA 2027",
+        "venue": "Las Vegas",
+        "city": "Las Vegas, NV, USA",
+        "organizer": "HLTH Inc.",
+        "description": "Flagship US healthcare innovation event featuring AI in healthcare, digital therapeutics, home care tech, and value-based care."
+      }
+    }
+  ]
+}

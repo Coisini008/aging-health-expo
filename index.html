@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>高齡健康展覽資訊網 | Aging &amp; Health Expo Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">✚</div>
+        <div>
+          <h1 id="site-title">高齡健康展覽公告網</h1>
+          <p id="site-subtitle" class="subtitle">輔具・長照・遠距醫療・智慧醫療（自動更新）</p>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <!-- 國內 / 國外切換按鈕 -->
+        <div class="scope-switch" role="group" aria-label="Exhibition Scope">
+          <button id="btn-scope-domestic" class="scope-btn active" data-scope="domestic">
+            🇹🇼 <span data-i18n="scope_domestic">國內展覽</span>
+          </button>
+          <button id="btn-scope-international" class="scope-btn" data-scope="international">
+            🌐 <span data-i18n="scope_international">國外展覽</span>
+          </button>
+        </div>
+
+        <!-- 語言切換機制 -->
+        <button id="btn-lang-toggle" class="lang-btn" type="button" title="Switch Language">
+          <span class="lang-icon">A/文</span>
+          <span id="lang-label">English</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- 自動更新狀態列 -->
+    <section class="status-banner" aria-label="Auto-update status">
+      <div class="status-left">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span id="auto-update-text">系統每日自動同步國內外展覽資訊</span>
+      </div>
+      <div class="status-right">
+        <span id="last-updated-label">最後更新：</span>
+        <time id="last-updated-time">--</time>
+      </div>
+    </section>
+
+    <!-- 場館 / 區域細分頁欄 -->
+    <nav class="venue-tabs-wrapper" aria-label="Venue or Region Filter">
+      <div id="venue-tabs" class="venue-tabs" role="tablist"></div>
+    </nav>
+
+    <!-- 多維度篩選列 -->
+    <section class="filter-panel" aria-label="Filters">
+      <div class="filter-row">
+        <div class="filter-group">
+          <span class="filter-label" id="label-categories">主題領域：</span>
+          <div id="category-chips" class="chip-group">
+            <button class="chip" data-cat="assistive_tech" type="button"></button>
+            <button class="chip" data-cat="long_term_care" type="button"></button>
+            <button class="chip" data-cat="telemedicine" type="button"></button>
+            <button class="chip" data-cat="smart_healthcare" type="button"></button>
+          </div>
+        </div>
+
+        <div class="filter-group filter-controls-right">
+          <select id="status-filter" class="select-input" aria-label="Time Status">
+            <option value="all"></option>
+            <option value="active"></option>
+            <option value="past"></option>
+          </select>
+
+          <div class="search-box">
+            <input id="search-input" type="search" placeholder="搜尋展覽名稱、城市或主辦單位..." />
+          </div>
+        </div>
+      </div>
+
+      <div class="results-meta">
+        <span id="results-count">顯示 0 筆展覽</span>
+        <button id="btn-reset-filters" class="reset-link" type="button">清除篩選</button>
+      </div>
+    </section>
+
+    <!-- 展覽卡片列表 -->
+    <section id="expo-grid" class="expo-grid" aria-live="polite"></section>
+
+    <!-- 無符合資料提示 -->
+    <section id="empty-state" class="empty-state hidden">
+      <p id="empty-state-text">目前沒有符合篩選條件的展覽。</p>
+      <button id="btn-empty-reset" class="btn-secondary" type="button">顯示全部展覽</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-note">僅提供高齡健康領域展覽公告資訊・資料由自動化排程定期更新</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
